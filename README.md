@@ -59,6 +59,8 @@ You pay only for the languages you import. The lexers run at full speed from the
 
 The 10 are Bash, CSS, Go, HTML, Java, JavaScript, JSON, Markdown, Python and YAML. The build of all ran on 24 cores and takes longer on fewer. The others ran on a laptop processor with 18 threads. The times leave out Go's standard library and chroma's main package, which were built before.
 
+The build of all also takes much memory, since Go compiles as many languages at once as the computer has threads. With eight at once it took 13.5 GB at the most, with four 9.8 GB and with two 6.3 GB. On a computer with 16 GB or less, write `go build -p 2`, or it may run out of memory. One language takes up to 3.6 GB, which is Sass.
+
 To make the wait shorter:
 
 - Import only the languages you need
