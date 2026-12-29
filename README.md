@@ -1,6 +1,6 @@
 # reglex-go
 
-Syntax highlighting lexers for 320 languages, compiled to Go code. They give the tokens of [chroma](https://github.com/alecthomas/chroma) v3.1.1, as chroma's own types, for a median 29 times fewer CPU cycles over 25 languages.
+Syntax highlighting lexers for 320 languages, compiled to Go code. They give the tokens of [chroma](https://github.com/alecthomas/chroma) v3.1.1, as chroma's own types, for a median 29 times fewer CPU cycles over 25 languages. `SpansAppend`, which gives positions in the text instead of strings, takes 183 times fewer than chroma's call.
 
 ## One language
 
