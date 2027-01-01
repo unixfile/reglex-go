@@ -1,6 +1,6 @@
 # reglex-go
 
-Syntax highlighting lexers for 320 languages, compiled to Go code. They give the tokens of [chroma](https://github.com/alecthomas/chroma) v3.1.1, as chroma's own types, for a median 29 times fewer CPU cycles over 25 languages.
+Syntax highlighting lexers for 320 languages, compiled to Go code. They give the tokens of [chroma](https://github.com/alecthomas/chroma) v3.1.1, as chroma's own types, for a median 30 times fewer CPU cycles over 25 languages. `SpansAppend`, which gives positions in the text instead of strings, takes 165 times fewer than chroma's call.
 
 ## One language
 
@@ -72,7 +72,7 @@ go build ./... &
 
 - In CI, keep the directory that `go env GOCACHE` names between runs
 
-If you need every language, a small program and quick builds more than speed, chroma's own lexers are the better choice.
+If every language, a small program and quick builds matter more to you than the last bit of speed, use [reglex-compact](https://github.com/unixfile/reglex-compact). It is still 23 times faster than chroma.
 
 ## Versions of chroma
 
