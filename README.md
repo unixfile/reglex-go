@@ -52,9 +52,9 @@ You pay only for the languages you import. The lexers run at full speed from the
 
 | Languages | First build | Program |
 |---|---|---|
-| JSON | under 1 s | 5 MB |
-| 10 common ones | 26 s | 22 MB |
-| all | 6 minutes | 334 MB |
+| JSON | under 1 s | 4 MB |
+| 10 common ones | 26 s | 24 MB |
+| all | 6 minutes | 356 MB |
 | chroma's own, all | under 1 s | 8 MB |
 
 The 10 are Bash, CSS, Go, HTML, Java, JavaScript, JSON, Markdown, Python and YAML. The build of all ran on 24 cores and takes longer on fewer. The others ran on a laptop processor with 18 threads. The times leave out Go's standard library and chroma's main package, which were built before.
